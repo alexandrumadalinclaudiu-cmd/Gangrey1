@@ -1,0 +1,32 @@
+CUM URC ACEST FOLDER PE GITHUB (prin browser, nu cu aplicatia GitHub Desktop)
+=============================================================================
+
+1. Intra pe github.com in browser, cu contul tau, si deschide
+   repository-ul AVIZIERGANG.
+
+2. Apasa butonul "Add file" (sus dreapta) -> "Upload files".
+
+3. Pe calculator, dezarhiveaza acest folder. Trage in pagina din browser
+   TOATE fisierele si folderele care sunt aici:
+      app/            (folderul intreg)
+      .github/        (folderul intreg, chiar daca e ascuns)
+      gradle/         (folderul intreg)
+      build.gradle
+      settings.gradle
+      gradle.properties
+      gradlew
+      gradlew.bat
+   Apoi apasa "Commit changes".
+
+4. Mergi la tab-ul "Actions" (sus). Construirea porneste singura.
+   Tine 3-5 minute. Cand apare bifa verde, deschide rularea si descarca
+   de jos "AvizierGang-APK".
+
+5. Dezarhiveaza ce ai descarcat. Pune app-debug.apk pe telefon, deschide-l
+   si alege "Permite" cand te intreaba de instalarea din surse necunoscute.
+
+DACA CEVA NU MERGE:
+- Daca la "Actions" nu apare nimic, inseamna ca folderul .github nu s-a urcat.
+  Verifica daca il vezi pe pagina repository-ului.
+- Daca apare rosu la Actions, deschide rularea, apasa pe randul cu eroarea
+  si trimite textul.
